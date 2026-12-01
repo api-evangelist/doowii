@@ -66,26 +66,104 @@
 
 Doowii provides a unified data platform for education, integrating institutional data, analytics, and AI into a managed solution. The platform enables educators to connect, govern, and analyze data across K‑12 and higher‑education institutions, offering tools for enrollment, retention, chronic absenteeism, and AI‑driven insights. Doowii emphasizes security, compliance, and support, serving schools and districts with a cloud‑based data ecosystem.
 
-**Areas:** Company
+**Areas:** Education · DataPlatform · Analytics · AI · K-12
 
 ## Doowii on APIs.io
 
 Everything profiled for Doowii is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/doowii/](https://apis.io/providers/doowii/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Doowii API](https://apis.io/apis/doowii/doowii-api/) — Doowii API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-01); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [GetGettingStartedQuickstartIntroducingDoowiiMdResponse](https://apis.io/schemas/doowii/doowii-get-getting-started-quickstart-introducing-doowii-md-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Doowii Context](https://apis.io/jsonld/doowii/doowii-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Doowii API Rules](https://apis.io/rules/doowii/doowii-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Doowii Domain Security](https://apis.io/security/doowii/doowii-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.doowii.io/)
-- [Documentation](https://www.doowii.io/)
+- [Getting started](https://support.doowii.io/getting-started/quickstart)
 - [Support](https://support.doowii.io/)
+- [Changelog](https://changelog.doowii.io/changelog)
 - [Blog](https://www.doowii.io/blog)
 - [Terms of service](https://www.doowii.io/terms-of-service)
 - [Privacy policy](https://www.doowii.io/privacy)
+- [Status](https://status.doowii.io/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/doowii/](https://apis.io/providers/doowii/).
+**Kin Score 36.9** — thin · rubric 0.30.0 · scored 2026-12-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 44.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 17.0 |
+
+**Agent readiness 18.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 11.8** — Education & Research
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/doowii/](https://apis.io/providers/doowii/).
 
 ## How this profile is made
 
